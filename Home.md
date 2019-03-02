@@ -1,10 +1,7 @@
-
- _Note that these project web pages are based on Wiki, which allows users to modify the content to correct typos, add information, or share their experience and tips with other users.  You are welcome to contribute to these project web pages.  To edit these pages or submit a ticket you must first [register and login](http://www.coin-or.org/usingTrac.html)._
-
-
 ## Introduction
 
 Osi (*O*pen *S*olver *I*nterface) provides an abstract base class to a generic linear programming (LP) solver, along with derived classes for specific solvers.  Many applications may be able to use the Osi to insulate themselves from a specific LP solver.  The following is a list of derived Osi classes:
+
 |Solver|Derived Class|
 |------|-------------|
 |[Cbc](http://projects.coin-or.org/Cbc/wiki)|OsiCbc (unmaintained)| 
@@ -22,7 +19,7 @@ Osi (*O*pen *S*olver *I*nterface) provides an abstract base class to a generic l
 -------------
 
 
-## !Background/Download
+## Background/Download
 
 
 Osi is written in C++ and is released as open source code under the [Eclipse Public License (EPL)](http://www.opensource.org/licenses/eclipse-1.0).  It is available from the [COIN-OR initiative](http://www.coin-or.org/).
@@ -126,7 +123,7 @@ If `Doxygen` is not available, you can download the documentation tarball from t
 -------------
 
 
-## !Presentations/Tutorials
+## Presentations/Tutorials
  * The most recent tutorial on OSI can be accessed from the [page on presentations from the 2004 CORS/INFORMS Joint Meeting in Banff](http://www.coin-or.org/Presentations/CORSINFORMSWorkshop04/index.html).
  * [The COIN-OR Open Solver Interface: Technology Overview](http://www.coin-or.org/Presentations/CORS2004-OSI.pdf): An overview of the COIN-OR OSI and design issues for a next-generation version given at CORS/INFORMS 2004 by Matthew Saltzman.
  * [Tutorials](http://coral.ie.lehigh.edu/%7Ecoin/) page at the Lehigh Industrial and Systems Engineering Department. 
@@ -142,5 +139,5 @@ If `Doxygen` is not available, you can download the documentation tarball from t
  * [Report a bug](http://projects.coin-or.org/Osi/newticket)
  * [Osi html documentation](http://www.coin-or.org/Doxygen/Osi/hierarchy.html)
  * [OSI2 Discussion](./osi2)
- * [wiki:SuccessStories], outdated [wiki:FAQ]
+ * [Success Stories](./SuccessStories), outdated [FAQ](./FAQ)
 
